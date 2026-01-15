@@ -1,0 +1,31 @@
+        
+        PUBLIC  main
+        EXTERN  Suma
+        EXTERN  Cmmdc
+
+        RSEG    CODE
+
+main:
+
+        ; Param 1
+        LDI     R16, 30
+        CLR     R17
+
+        ; Param 2
+        LDI     R18, 18
+        CLR     R19
+
+        CALL   Suma
+        ; Rezulatul se afla in r16,r17
+        ldi     r16, 60
+        clr     r17
+        
+        ldi     r18, 36
+        clr     r19
+        
+        call    Cmmdc
+        
+
+loop:
+        RJMP    loop
+        end

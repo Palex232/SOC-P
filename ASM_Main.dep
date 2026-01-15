@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <fileVersion>4</fileVersion>
+    <fileChecksum>1671763070</fileChecksum>
+    <configuration>
+        <name>Debug</name>
+        <outputs>
+            <file>$TOOLKIT_DIR$\lib\dlib\dlAVR-3s-ec_mul-f.r90</file>
+            <file>$TOOLKIT_DIR$\src\template\cfgm1280.xcl</file>
+            <file>$PROJ_DIR$\Debug\Obj\asm.r90</file>
+            <file>$PROJ_DIR$\Debug\Exe\ASM_Main.d90</file>
+            <file>$PROJ_DIR$\Debug\Exe\C_Lib.r90</file>
+            <file>$PROJ_DIR$\Debug\List\ASM_Main.map</file>
+            <file>$PROJ_DIR$\asm.s90</file>
+            <file>$TOOLKIT_DIR$\src\template\cfg3soim.xcl</file>
+        </outputs>
+        <file>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>XLINK</name>
+                    <file> 3 5</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Debug\Exe\ASM_Main.d90</name>
+            <outputs>
+                <tool>
+                    <name>XLINK</name>
+                    <file> 5</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>XLINK</name>
+                    <file> 1 7 2 4 0</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\asm.s90</name>
+            <outputs>
+                <tool>
+                    <name>AAVR</name>
+                    <file> 2</file>
+                </tool>
+            </outputs>
+        </file>
+    </configuration>
+    <configuration>
+        <name>Release</name>
+        <outputs />
+        <forcedrebuild>
+            <name>[MULTI_TOOL]</name>
+            <tool>XLINK</tool>
+        </forcedrebuild>
+    </configuration>
+</project>
